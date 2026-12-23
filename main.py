@@ -170,6 +170,13 @@ def draw():
     arc(d,(300,500,470,600),25,155,(200,70,80),22)
     circle(d,385,578,24,(255,205,80),INK,5)
     line(d,[(368,586),(402,586)],INK,4); circle(d,385,596,5,INK)
+    # one nervous sweat drop by the ear, plus wet shine streaks
+    # on the spill so the coffee reads as freshly spilled liquid
+    poly(d,[(565,300),(545,345),(585,345)],(140,200,240),INK,4)
+    circle(d,565,345,20,(140,200,240),INK,4)
+    circle(d,558,338,6,(255,255,255,220))
+    for (x1,y1,x2,y2) in [(680,862,790,845),(820,885,910,872),(700,900,775,912)]:
+        line(d,[(x1,y1),(x2,y2)],(255,230,200,150),7)
     return img.resize((1024,1024),Image.LANCZOS)
 
 def main():
